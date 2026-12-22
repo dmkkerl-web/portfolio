@@ -6,4 +6,4 @@
 --A simple web Portfolio developed with HTML, CSS and JavaScript
 
 ## Live Demo
-[Visit my Portfolio here](https://github.com/dmkkerl-web/portfolio);
+[Visit my Portfolio here](https://dmkkerl-web.github.io/portfolio/)
